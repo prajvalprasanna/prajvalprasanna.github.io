@@ -1,8 +1,44 @@
 // Current active tab
 let currentTab = 'work';
 
+// ===== Theme (dark / light) =====
+// The initial theme is applied by an inline script in index.html's <head>.
+function currentTheme() {
+    return document.documentElement.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
+}
+
+function updateThemeToggle() {
+    const btn = document.getElementById('theme-toggle');
+    if (!btn) return;
+    const next = currentTheme() === 'dark' ? 'light' : 'dark';
+    const label = `Switch to ${next} mode`;
+    btn.setAttribute('aria-label', label);
+    btn.title = label;
+    btn.innerHTML = `<i class="fas fa-${next === 'light' ? 'sun' : 'moon'}"></i>`;
+}
+
+function setTheme(theme, persist) {
+    document.documentElement.setAttribute('data-theme', theme);
+    if (persist) {
+        try { localStorage.setItem('theme', theme); } catch (e) { /* storage blocked */ }
+    }
+    updateThemeToggle();
+}
+
+function toggleTheme() {
+    setTheme(currentTheme() === 'dark' ? 'light' : 'dark', true);
+}
+
+// Follow the OS setting until the visitor picks a theme themselves
+window.matchMedia('(prefers-color-scheme: light)').addEventListener('change', (e) => {
+    let saved = null;
+    try { saved = localStorage.getItem('theme'); } catch (err) { /* storage blocked */ }
+    if (!saved) setTheme(e.matches ? 'light' : 'dark', false);
+});
+
 // Initialize the website
 document.addEventListener('DOMContentLoaded', () => {
+    updateThemeToggle();
     loadProfile();
     loadFeatured();
     renderSkills();
@@ -227,7 +263,9 @@ function renderGrid(filterText = '') {
         } else if (currentTab === 'projects') {
             return `
                 <a href="${item.link}" class="card" target="_blank">
-                    <img src="${item.image}" alt="${item.title}" class="card-img">
+                    ${item.image
+                        ? `<img src="${item.image}" alt="${item.title}" class="card-img">`
+                        : `<div class="card-thumb" style="background:${item.gradient}"><i class="${item.icon}"></i></div>`}
                     <div class="card-content">
                         <h3 class="card-title">${item.title}</h3>
                         <p class="card-desc">${item.description}</p>

@@ -1,27 +1,59 @@
+/* ===== Themes =====
+   Dark (default): near-black with purple accents.
+   Light: soft white with deep-purple accents.
+   The active theme is set as data-theme on <html> (see index.html + script.js). */
 :root {
-    /* Rich, Muted Navy (Lighter than your current black) */
-    --bg-color: #232732;
+    color-scheme: dark;
 
-    /* Soft White */
-    --text-color: #e3e8ee;
+    --bg-color: #0c0b10;            /* near-black page */
+    --card-bg: #16141d;             /* raised surfaces */
+    --card-border: #2a2733;
+    --text-color: #e9e7ef;
+    --heading-color: #ffffff;
+    --secondary-text: #a19eac;
 
-    /* Soft Coral or Gold warms up the dark theme */
-    --accent-color: #0eb6e0;
-    /* Or try #fbbf24 for Gold */
+    --accent-color: #c084fc;        /* purple for text, icons, borders */
+    --accent-strong: #7c3aed;       /* purple for filled buttons */
+    --on-accent: #ffffff;           /* text on filled buttons */
+    --accent-soft: rgba(192, 132, 252, 0.1);
+    --accent-border: rgba(192, 132, 252, 0.3);
+    --accent-glow: rgba(124, 58, 237, 0.55);
 
-    /* Blue-grey text */
-    --secondary-text: #9ca3af;
-
-    /* Slightly lighter navy for cards */
-    --card-bg: #2d323e;
-
-    /* Subtle border */
-    --card-border: #3f4451;
-
-    /* Pink/Coral tint */
-    --hover-bg: rgba(244, 114, 182, 0.1);
+    --tag-bg: rgba(255, 255, 255, 0.03);
+    --controls-bg: rgba(12, 11, 16, 0.85);
+    --overlay-bg: rgba(5, 4, 8, 0.75);
+    --card-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
+    --award-color: #fbbf24;
+    --glow-1: rgba(168, 85, 247, 0.08);
+    --glow-2: rgba(124, 58, 237, 0.06);
 
     --font-main: 'Inter', sans-serif;
+}
+
+:root[data-theme="light"] {
+    color-scheme: light;
+
+    --bg-color: #f7f6fb;
+    --card-bg: #ffffff;
+    --card-border: #e4e1ec;
+    --text-color: #1c1a23;
+    --heading-color: #0b0a10;
+    --secondary-text: #5b5868;
+
+    --accent-color: #7c3aed;
+    --accent-strong: #7c3aed;
+    --on-accent: #ffffff;
+    --accent-soft: rgba(124, 58, 237, 0.08);
+    --accent-border: rgba(124, 58, 237, 0.28);
+    --accent-glow: rgba(124, 58, 237, 0.35);
+
+    --tag-bg: rgba(124, 58, 237, 0.03);
+    --controls-bg: rgba(255, 255, 255, 0.85);
+    --overlay-bg: rgba(20, 16, 30, 0.45);
+    --card-shadow: 0 10px 30px -12px rgba(40, 20, 80, 0.18);
+    --award-color: #d97706;
+    --glow-1: rgba(124, 58, 237, 0.06);
+    --glow-2: rgba(192, 38, 211, 0.05);
 }
 
 * {
@@ -37,6 +69,7 @@ body {
     line-height: 1.6;
     display: flex;
     min-height: 100vh;
+    transition: background-color 0.25s ease, color 0.25s ease;
 }
 
 /* Background Animation - Subtle */
@@ -46,8 +79,8 @@ body {
     left: 0;
     width: 100%;
     height: 100%;
-    background: radial-gradient(circle at 10% 20%, rgba(56, 189, 248, 0.05) 0%, transparent 40%),
-        radial-gradient(circle at 90% 80%, rgba(139, 92, 246, 0.05) 0%, transparent 40%);
+    background: radial-gradient(circle at 10% 20%, var(--glow-1) 0%, transparent 40%),
+        radial-gradient(circle at 90% 80%, var(--glow-2) 0%, transparent 40%);
     z-index: -1;
     pointer-events: none;
 }
@@ -70,6 +103,37 @@ body {
     overflow-y: auto;
 }
 
+/* Theme toggle (top-right of the sidebar) */
+.theme-toggle {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid var(--card-border);
+    background: var(--card-bg);
+    color: var(--accent-color);
+    font-size: 1rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+}
+
+.theme-toggle:hover {
+    background: var(--accent-strong);
+    border-color: var(--accent-strong);
+    color: var(--on-accent);
+    transform: rotate(-15deg);
+}
+
+.theme-toggle:focus-visible {
+    outline: 2px solid var(--accent-color);
+    outline-offset: 2px;
+}
+
 .profile-img {
     width: 160px;
     height: 160px;
@@ -84,7 +148,7 @@ body {
     font-size: 1.8rem;
     font-weight: 700;
     margin-bottom: 5px;
-    color: #fff;
+    color: var(--heading-color);
 }
 
 .profile-title {
@@ -144,8 +208,9 @@ body {
 }
 
 .social-btn:hover {
-    background: var(--accent-color);
-    color: #fff;
+    background: var(--accent-strong);
+    border-color: var(--accent-strong);
+    color: var(--on-accent);
     transform: translateY(-2px);
 }
 
@@ -164,13 +229,13 @@ body {
     gap: 10px;
     width: 100%;
     padding: 12px 20px;
-    background: var(--accent-color);
-    color: #fff;
+    background: var(--accent-strong);
+    color: var(--on-accent);
     text-decoration: none;
     font-weight: 600;
     font-size: 0.95rem;
     border-radius: 8px;
-    border: 1px solid var(--accent-color);
+    border: 1px solid var(--accent-strong);
     transition: all 0.2s ease;
 }
 
@@ -182,7 +247,7 @@ body {
     background: transparent;
     color: var(--accent-color);
     transform: translateY(-2px);
-    box-shadow: 0 8px 20px -8px rgba(14, 182, 224, 0.5);
+    box-shadow: 0 8px 20px -8px var(--accent-glow);
 }
 
 /* Main Content Area */
@@ -199,7 +264,7 @@ body {
     font-size: 1.5rem;
     font-weight: 700;
     margin-bottom: 30px;
-    color: #fff;
+    color: var(--heading-color);
     padding-bottom: 10px;
     border-bottom: 2px solid var(--card-border);
     display: inline-block;
@@ -242,7 +307,7 @@ body {
     font-size: 1.6rem;
     font-weight: 700;
     margin-bottom: 12px;
-    color: #fff;
+    color: var(--heading-color);
 }
 
 .featured-desc {
@@ -260,7 +325,7 @@ body {
     position: sticky;
     top: 20px;
     z-index: 5;
-    background: rgba(15, 23, 42, 0.9);
+    background: var(--controls-bg);
     backdrop-filter: blur(10px);
     padding: 15px;
     border-radius: 12px;
@@ -285,8 +350,8 @@ body {
 }
 
 .tab-btn.active {
-    background: var(--accent-color);
-    color: #fff;
+    background: var(--accent-strong);
+    color: var(--on-accent);
 }
 
 .search-bar {
@@ -300,7 +365,7 @@ body {
     background: var(--bg-color);
     border: 1px solid var(--card-border);
     border-radius: 8px;
-    color: #fff;
+    color: var(--text-color);
     font-family: var(--font-main);
     font-size: 0.95rem;
 }
@@ -343,7 +408,7 @@ body {
 .card:hover {
     transform: translateY(-3px);
     border-color: var(--accent-color);
-    box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.3);
+    box-shadow: var(--card-shadow);
 }
 
 .card-img {
@@ -362,7 +427,7 @@ body {
     font-size: 1.4rem;
     font-weight: 600;
     margin-bottom: 10px;
-    color: #fff;
+    color: var(--heading-color);
 }
 
 .card-desc {
@@ -382,7 +447,7 @@ body {
     display: flex;
     align-items: center;
     gap: 6px;
-    background: rgba(255, 255, 255, 0.03);
+    background: var(--tag-bg);
     padding: 6px 12px;
     border-radius: 6px;
     font-size: 0.85rem;
@@ -392,7 +457,7 @@ body {
 }
 
 .tag:hover {
-    background: rgba(56, 189, 248, 0.1);
+    background: var(--accent-soft);
 }
 
 .tag-icon {
@@ -491,7 +556,7 @@ body {
     height: 10px;
     border-radius: 50%;
     background: var(--accent-color);
-    border: 2px solid #fff;
+    border: 2px solid var(--bg-color);
     box-shadow: 0 0 0 2px var(--accent-color);
 }
 
@@ -661,7 +726,7 @@ a.cert-item:hover {
 }
 
 .award-item > i {
-    color: #fbbf24;
+    color: var(--award-color);
 }
 
 .cert-name {
@@ -683,7 +748,7 @@ a.cert-item:hover {
 .modal-overlay {
     position: fixed;
     inset: 0;
-    background: rgba(10, 13, 20, 0.7);
+    background: var(--overlay-bg);
     backdrop-filter: blur(6px);
     z-index: 100;
     display: none;
@@ -737,8 +802,8 @@ a.cert-item:hover {
 }
 
 .modal-close:hover {
-    background: var(--accent-color);
-    color: #fff;
+    background: var(--accent-strong);
+    color: var(--on-accent);
 }
 
 .modal-header {
@@ -762,7 +827,7 @@ a.cert-item:hover {
 .modal-title {
     font-size: 1.7rem;
     font-weight: 700;
-    color: #fff;
+    color: var(--heading-color);
     margin-top: 4px;
     line-height: 1.2;
 }
@@ -778,8 +843,8 @@ a.cert-item:hover {
     display: flex;
     align-items: center;
     gap: 8px;
-    background: rgba(14, 182, 224, 0.1);
-    border: 1px solid rgba(14, 182, 224, 0.3);
+    background: var(--accent-soft);
+    border: 1px solid var(--accent-border);
     color: var(--accent-color);
     padding: 8px 14px;
     border-radius: 8px;
@@ -793,8 +858,8 @@ a.cert-item:hover {
     gap: 8px;
     margin-bottom: 28px;
     padding: 10px 18px;
-    background: var(--accent-color);
-    color: #fff;
+    background: var(--accent-strong);
+    color: var(--on-accent);
     border-radius: 8px;
     font-size: 0.9rem;
     font-weight: 600;

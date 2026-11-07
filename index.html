@@ -5,6 +5,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Prajval P | Portfolio</title>
+    <!-- Apply the saved (or system) theme before the page paints, so it never flashes the wrong one -->
+    <script>
+        (function () {
+            var saved = null;
+            try { saved = localStorage.getItem('theme'); } catch (e) {}
+            var theme = saved || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+            document.documentElement.setAttribute('data-theme', theme);
+        })();
+    </script>
     <link rel="stylesheet" href="style.css">
     <!-- Font Awesome for Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -17,6 +26,10 @@
 
     <!-- Fixed Left Sidebar -->
     <aside class="sidebar">
+        <button class="theme-toggle" id="theme-toggle" onclick="toggleTheme()" type="button"
+            aria-label="Switch to light mode" title="Switch to light mode">
+            <i class="fas fa-sun"></i>
+        </button>
         <img src="" alt="Profile" class="profile-img" id="profile-img">
         <h1 class="profile-name" id="profile-name"></h1>
         <p class="profile-title" id="profile-title"></p>

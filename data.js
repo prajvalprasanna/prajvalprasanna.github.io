@@ -1,10 +1,10 @@
 const data = {
     profile: {
         name: "Prajval P",
-        title: "Sr. Gen AI Engineer & Data Scientist",
-        about: "Gen AI Engineer & Data Scientist with 4.6 years of experience architecting scalable AI solutions on Azure and OCI. I specialize in agentic workflows, RAG pipelines, and multi-agent systems using LangGraph, MCP, and LLMs — turning complex business problems into production-grade AI.",
+        title: "Senior Software Engineer — Generative AI & Agentic Systems",
+        about: "Software engineer with 5+ years of Python experience building and launching production ML and Generative AI systems on Azure. I design agentic LLM workflows — LangGraph orchestration, tool calling, human-in-the-loop, guardrails — and the infrastructure behind them: model deployment, automated evaluation, observability, and inference cost optimization.",
         image: "image/profile_pic.jpg",
-        resume: "resume/Prajval P - Resume 20260508.pdf",
+        resume: "resume/Prajval P - Resume 20261022.pdf",
         contact: {
             email: "prajvalprasannakumar@gmail.com",
             phone: "",
@@ -18,22 +18,22 @@ const data = {
         ],
         experience: [
             {
-                role: "Sr. Engineer – Gen AI",
+                role: "Senior Engineer – Generative AI",
                 company: "Aspire Systems",
                 year: "Jun 2025 - Present",
-                desc: "Architecting multi-agent systems with LangGraph, MCP, and Bland AI for client-facing Gen AI PoCs."
+                desc: "Building multi-agent LangGraph systems, closed-loop LLM evaluation, MCP-powered agents, and voice AI for US and European clients."
             },
             {
-                role: "Systems Engineer",
+                role: "Systems Engineer – Associate Data Scientist",
                 company: "Tata Consultancy Services",
                 year: "Aug 2023 - Jan 2025",
-                desc: "Built enterprise RAG chatbots and a hybrid tariff plan recommender on Azure."
+                desc: "Launched production RAG assistants (40% faster ticket resolution) and a hybrid tariff recommender that cut churn by 7%."
             },
             {
                 role: "Assistant System Engineer",
                 company: "Tata Consultancy Services",
                 year: "Aug 2021 - Aug 2023",
-                desc: "Delivered demand forecasting, customer segmentation, and a next-best-action engine for a 10M+ user telecom client."
+                desc: "Delivered demand forecasting (15% lower MAPE), customer segmentation, and a real-time next-best-action API for a 10M+ user telecom client."
             },
             {
                 role: "Research Intern",
@@ -59,80 +59,129 @@ const data = {
     },
     latestWork: {
         type: "work",
-        id: "transcript-eval"
+        id: "transfer-credit"
     },
     skills: {
-        "Generative AI": [
-            "Agentic Workflows", "RAG", "LangChain", "LangGraph", "Model Context Protocol (MCP)",
-            "Azure OpenAI", "Bland AI (Voice)", "Chroma DB", "LangSmith", "Arize AI"
+        "Generative AI & Agents": [
+            "LLMs", "Agentic AI", "Multi-Agent Systems", "LangGraph", "LangChain", "LlamaIndex",
+            "Model Context Protocol (MCP)", "Tool Calling", "Human-in-the-Loop", "Prompt Engineering",
+            "Structured Outputs", "Azure OpenAI", "Bland AI (Voice)"
+        ],
+        "RAG": [
+            "Hybrid Search", "Semantic Chunking", "Embeddings", "Reranking", "Metadata Filtering",
+            "Azure AI Search", "Chroma", "FAISS", "Context Compression"
+        ],
+        "LLMOps & Evaluation": [
+            "LLM-as-a-Judge", "Rule-based Evaluators", "Recall@K / F1 / NDCG", "OpenTelemetry",
+            "OpenInference", "Arize AX", "Guardrails", "PII Redaction", "Model Routing",
+            "Prompt Caching", "Token Cost Optimization"
+        ],
+        "Languages & Backend": [
+            "Python (AsyncIO, FastAPI, Pydantic, pytest)", "SQL", "REST & WebSocket APIs",
+            "Data Structures & Algorithms", "Distributed System Design"
         ],
         "Machine Learning": [
-            "LightGBM", "TensorFlow", "PyTorch", "Scikit-learn", "Computer Vision (Faster R-CNN)",
-            "Forecasting (Prophet)", "LambdaMART"
+            "PyTorch", "Scikit-learn", "LightGBM", "Learning to Rank (LambdaMART)",
+            "Recommender Systems", "Time-Series Forecasting (Prophet)", "TensorFlow", "Computer Vision"
         ],
-        "Cloud & MLOps": [
-            "Azure (ML Studio, AKS, Foundry)", "OCI", "Docker", "Git", "SQL", "PySpark", "Power BI"
+        "Cloud & DevOps": [
+            "Azure (OpenAI, AKS, Functions, Cosmos DB, Blob Storage, SQL DB, ML)", "Oracle Cloud (OCI)",
+            "Docker", "Kubernetes", "Redis", "CI/CD (Azure DevOps, GitHub Actions)", "SonarQube"
         ]
     },
     workProjects: [
         {
-            id: "transcript-eval",
-            title: "Transcript Evaluation & AI Observability",
+            id: "transfer-credit",
+            title: "Multi-Agent Transfer-Credit Automation",
             company: "Aspire Systems",
-            role: "Sr. Engineer – Gen AI",
+            role: "Senior Engineer – Generative AI",
             period: "2025 - Present",
-            icon: "fas fa-gauge-high",
-            gradient: "linear-gradient(135deg, #0eb6e0 0%, #5b6ef5 100%)",
-            summary: "Built the evaluation and observability framework for an agentic transcript-evaluation system that determines university transfer-credit eligibility for admissions teams.",
-            tags: ["arize", "langchain", "azure open ai", "llm"],
+            icon: "fas fa-graduation-cap",
+            gradient: "linear-gradient(135deg, #a855f7 0%, #2e1065 100%)",
+            summary: "A 3-agent LangGraph pipeline that automates transfer-credit evaluation for a US university — cutting each transcript from several hours of manual advisor work to 30–45 minutes, human review included.",
+            tags: ["langgraph", "agents", "azure open ai", "fastapi", "redis", "llm"],
             impact: [
-                "Per-phase accuracy tracked from SME audit logs",
-                "Automated metrics refresh every 15 minutes",
-                "End-to-end observability via Arize AI"
+                "Several hours → 30–45 min per transcript",
+                "~96.8% field-level extraction accuracy",
+                "Human-in-the-loop edits skip re-extraction"
             ],
             details: {
-                problem: "An agentic transcript 'TRACE' system evaluates student transfer-credit eligibility for university admissions SMEs (internal tool, not student-facing). It runs a multi-phase pipeline — extraction (LlamaParse), rule-based pre-evaluation with Azure OpenAI GPT-4.1 (grade, psychology-course, and bachelor's-rule checks), course matching against the university's course database (Walden University), report generation, and feedback submission — but there was no systematic way to measure how accurate each phase was or to observe the system in production.",
+                problem: "Admissions advisors at a US university evaluated every incoming transcript by hand to decide which courses would transfer for credit — several hours of work per transcript. Decisions had to follow the institution's rules exactly, so a hallucinated credit decision was not acceptable.",
                 approach: [
-                    "Designed an evaluation framework using LLM-as-a-judge alongside SME audit logs.",
-                    "Defined per-phase accuracy as (fields extracted − fields corrected by SMEs) / fields extracted, computed across each pipeline stage.",
-                    "Built an Azure Function App that runs every 15 minutes to compute these metrics and push results to the Arize AI platform.",
-                    "Integrated the application with Arize using custom LangChain instrumentation tailored to the client's evaluation requirements."
+                    "Built a 3-agent LangGraph pipeline — document extraction, rule-based eligibility, and course matching — served to advisors over FastAPI WebSockets.",
+                    "Implemented human-in-the-loop resume with LangGraph interrupt() and Redis checkpointing, so an advisor's correction re-runs only the downstream stages instead of the expensive extraction stage.",
+                    "Kept course matching deterministic (async SQLAlchemy and regex over the institution's transfer-articulation tables) and enforced LLM output contracts: 10-course batches, input/output count checks, Pydantic schema validation, temperature 0.",
+                    "Routed workloads across three Azure OpenAI deployments — concurrent rule evaluation on GPT-4o-mini, orchestration and extraction cleanup on GPT-4o — to lower inference cost and isolate rate limits.",
+                    "Shipped through 4-environment Azure DevOps CI/CD with SonarQube quality gates and pytest suites."
                 ],
-                stack: ["Arize AI", "LangChain (custom instrumentation)", "Azure OpenAI (GPT-4.1)", "Azure Functions", "LlamaParse", "Python"],
+                stack: ["LangGraph", "Azure OpenAI (GPT-4o, GPT-4o-mini)", "FastAPI (WebSockets)", "Redis", "Async SQLAlchemy", "Pydantic", "Azure DevOps", "SonarQube", "pytest"],
                 results: [
-                    "Quantified accuracy at every phase of the agentic pipeline using real SME corrections.",
-                    "Continuous, automated metric refresh and end-to-end production observability.",
-                    "Evaluation tuned to the client's domain rules and admissions workflow."
+                    "Transcript evaluation cut from several hours to 30–45 minutes per transcript, human review included.",
+                    "~96.8% field-level extraction accuracy on evaluated batches.",
+                    "Advisor corrections no longer trigger a re-run of extraction, cutting re-processing cost.",
+                    "No hallucinated credit decisions: matching is deterministic and every LLM output is schema- and count-checked."
+                ]
+            }
+        },
+        {
+            id: "llm-eval",
+            title: "Closed-Loop LLM Evaluation & Observability",
+            company: "Aspire Systems",
+            role: "Senior Engineer – Generative AI",
+            period: "2025 - Present",
+            icon: "fas fa-gauge-high",
+            gradient: "linear-gradient(135deg, #7c3aed 0%, #0f0a1a 100%)",
+            summary: "An evaluation service that turns advisor corrections into free ground truth — scoring every run of the transfer-credit pipeline field by field and attaching per-stage accuracy to its trace in Arize AX.",
+            tags: ["arize", "opentelemetry", "llmops", "llm"],
+            impact: [
+                "Every run scored against expert output",
+                "Per-stage accuracy on each OpenTelemetry trace",
+                "Failures traced to extraction, rules, or matching"
+            ],
+            details: {
+                problem: "The transfer-credit pipeline had no systematic way to measure its accuracy in production. Advisors were already correcting its output during review, but those corrections weren't being used — and when a result was wrong, there was no way to tell which stage caused it.",
+                approach: [
+                    "Built a timer-triggered Azure Functions service that scores every run field by field against the advisor-corrected output.",
+                    "Used order-invariant list alignment instead of an LLM judge, so scores are deterministic and cheap to compute.",
+                    "Wrote per-stage accuracy onto the matching OpenTelemetry trace in Arize AX.",
+                    "Covered evaluation edge cases — reordered lists, duplicate attempts, unreviewed stages — with pytest suites, shipped through 4-environment Azure DevOps CI/CD with SonarQube quality gates."
+                ],
+                stack: ["Azure Functions", "Arize AX", "OpenTelemetry", "Python", "pytest", "Azure DevOps"],
+                results: [
+                    "Advisor corrections became free, continuously updated ground truth.",
+                    "Each production run carries its own per-stage accuracy in Arize AX.",
+                    "Failures now trace directly to extraction, rules, or matching."
                 ]
             }
         },
         {
             id: "sow-layout",
-            title: "Multi-Tenant Scope-of-Work & Layout Generation",
+            title: "Multi-Tenant Scope-of-Work Generation Engine",
             company: "Aspire Systems",
-            role: "Sr. Engineer – Gen AI",
+            role: "Senior Engineer – Generative AI",
             period: "2025",
             icon: "fas fa-ruler-combined",
-            gradient: "linear-gradient(135deg, #f59e0b 0%, #ec4899 100%)",
-            summary: "A Gen AI system that generates Scope-of-Work documents and scaled layout diagrams for home and industrial remodelling projects from a multi-tenant platform's data.",
-            tags: ["azure open ai", "llm", "agents"],
+            gradient: "linear-gradient(135deg, #c026d3 0%, #3b0764 100%)",
+            summary: "A LangGraph agent that drafts Scope-of-Work documents for home and industrial remodelling projects by querying a multi-tenant platform's SQL databases through MCP tools — cutting drafting from hours to seconds.",
+            tags: ["langgraph", "mcp", "agents", "azure open ai", "llm"],
             impact: [
-                "Auto-generated SoWs from prospect & project data",
-                "Produced scaled, spatially-aware layout diagrams",
-                "Multi-tenant across many integrator businesses"
+                "Drafting cut from hours (up to a full day) to seconds",
+                "Tenant-scoped data isolation via MCP tools",
+                "Scaled layout diagrams alongside the scope"
             ],
             details: {
-                problem: "An AV / system-integration platform serves businesses doing home and industrial remodelling. Producing the Scope-of-Work documents and physical layout plans for each prospect was manual and time-consuming across a large multi-tenant customer base.",
+                problem: "An AV / system-integration platform serves businesses doing home and industrial remodelling. Each Scope-of-Work document took hours of manual line-item review — up to a full working day — across a large multi-tenant customer base.",
                 approach: [
-                    "Used the platform's multi-tenant database — current prospect description, line items, location, and work description — as the grounding context for generation.",
+                    "Built a LangGraph agent that queries the platform's multi-tenant SQL databases through Model Context Protocol (MCP) tools — prospect description, line items, location, and work description.",
+                    "Enforced tenant-scoped data isolation and schema guardrails so the agent only ever reads the requesting tenant's data.",
                     "Generated tailored Scope-of-Work documents for each remodelling project.",
                     "Generated scaled layout diagrams that placed items spatially (e.g. a TV on the north wall, stereo speakers at each corner)."
                 ],
-                stack: ["Azure OpenAI", "Multi-tenant database", "Python"],
+                stack: ["LangGraph", "Model Context Protocol (MCP)", "Azure OpenAI", "SQL (multi-tenant)", "Python"],
                 results: [
-                    "Automated SoW authoring directly from existing platform data.",
-                    "Delivered spatially-aware, scaled layouts alongside the written scope.",
-                    "Worked consistently across the platform's multi-tenant clients."
+                    "Drafting time cut from hours of manual line-item review per document to seconds.",
+                    "Worked across the platform's multi-tenant clients with tenant-scoped data isolation.",
+                    "Delivered spatially-aware, scaled layouts alongside the written scope."
                 ]
             }
         },
@@ -140,28 +189,28 @@ const data = {
             id: "genai-pocs",
             title: "Client-Facing Gen AI PoCs",
             company: "Aspire Systems",
-            role: "Sr. Engineer – Gen AI",
+            role: "Senior Engineer – Generative AI",
             period: "2025",
             icon: "fas fa-flask",
-            gradient: "linear-gradient(135deg, #8b5cf6 0%, #0eb6e0 100%)",
-            summary: "A series of multimodal, voice, and RAG proof-of-concepts that translated client business problems into deployable Gen AI solutions across document, voice, and data modalities.",
+            gradient: "linear-gradient(135deg, #6d28d9 0%, #18181b 100%)",
+            summary: "Voice, multimodal, and RAG builds that translated client business problems into deployable Gen AI solutions — including low-latency voice AI for a European bank.",
             tags: ["blandai", "mcp", "rag", "llm", "azure open ai"],
             impact: [
+                "Low-latency voice AI for a European bank",
                 "Document extraction PoC scaling toward 8,000 US authorities",
-                "Voice-driven support automation for a bank",
                 "Self-serve PDF/Excel Q&A with auto-generated charts"
             ],
             details: {
                 problem: "Clients needed proof that Gen AI could solve concrete business problems across different input modalities — document processing, voice support, and conversational data analysis — before committing to full builds.",
                 approach: [
                     "Document analysis: used multimodal LLMs to extract a defined set of key-value pairs from USA toll-fine tickets for easy downstream processing — covering 25 issuing authorities, with a design path to scale to ~8,000 US issuing authorities.",
-                    "Voice support: integrated Bland AI voice models to handle support calls for a bank, wired to an MCP server over the database (MCP-DB) and other internal tools.",
+                    "Voice AI (European bank): built low-latency conversational voice workflows with Bland AI and Azure OpenAI, using webhook-triggered RAG grounded in bank policy and prompt caching to cut spoken response latency and per-call token usage; wired to an MCP server over the database (MCP-DB) and other internal tools.",
                     "RAG bot (HDFC): enabled users to upload PDFs and Excel sheets and ask questions; a Matplotlib agent generated charts and visual answers for spreadsheet-based queries."
                 ],
-                stack: ["Multimodal LLMs", "Bland AI", "Model Context Protocol (MCP)", "RAG", "Matplotlib agent", "Azure OpenAI"],
+                stack: ["Multimodal LLMs", "Bland AI", "Model Context Protocol (MCP)", "RAG", "Prompt caching", "Matplotlib agent", "Azure OpenAI"],
                 results: [
                     "Demonstrated structured extraction at scale for US toll-fine processing.",
-                    "Showed voice-driven support automation backed by live internal data via MCP.",
+                    "Lower spoken-response latency and per-call token usage for bank support calls, grounded in bank policy and live internal data.",
                     "Delivered a self-serve document & spreadsheet Q&A bot with automatic visualizations."
                 ]
             }
@@ -173,9 +222,9 @@ const data = {
             role: "Systems Engineer- Data Scientist",
             period: "2023 - 2025",
             icon: "fas fa-robot",
-            gradient: "linear-gradient(135deg, #7c3aed 0%, #0eb6e0 100%)",
-            summary: "Two production RAG assistants — a customer-support bot and an HR-policy bot — built on Azure OpenAI and Chroma DB, deployed on AKS via Docker.",
-            tags: ["rag", "azure open ai", "chromadb", "langchain", "llm", "docker"],
+            gradient: "linear-gradient(135deg, #9333ea 0%, #4c1d95 100%)",
+            summary: "Two production RAG assistants — a customer-support bot and an HR-policy bot — served as FastAPI services on AKS with Azure OpenAI, self-hosted Chroma, and Azure AD role-based access.",
+            tags: ["rag", "azure open ai", "chromadb", "langchain", "fastapi", "llm", "docker"],
             impact: [
                 "40% faster ticket resolution",
                 "60% fewer manual policy queries",
@@ -187,9 +236,10 @@ const data = {
                     "Built a seven-stage RAG pipeline: Blob Storage ingestion, LangChain chunking (512–1024 tokens), Azure OpenAI embeddings, Chroma DB vector store, top-K cosine retrieval, prompt augmentation, and GPT-4 generation.",
                     "Added metadata filtering (department/region/role), hybrid semantic + keyword search, Azure AD auth, and an automated re-indexing pipeline.",
                     "Chose RAG over fine-tuning for real-time updates, source attribution, and reduced hallucination; chose self-hosted Chroma DB over Azure Cognitive Search for flexibility and cost.",
-                    "Containerized Chroma DB with Docker and deployed on AKS with auto-scaling and caching."
+                    "Raised retrieval quality by tuning 1,024-token chunking and metadata filtering against an evaluation harness (Recall@5, F1, LLM-as-a-judge) built on curated question-answer sets.",
+                    "Served both assistants as FastAPI services; containerized Chroma DB with Docker and deployed on AKS with auto-scaling and caching."
                 ],
-                stack: ["Azure OpenAI (GPT-4)", "Chroma DB", "LangChain", "Azure Blob Storage", "Docker", "AKS", "Azure AD"],
+                stack: ["Azure OpenAI (GPT-4)", "Chroma DB", "LangChain", "FastAPI", "Azure Blob Storage", "Docker", "AKS", "Azure AD"],
                 results: [
                     "40% reduction in average support ticket resolution time.",
                     "60% decrease in manual HR policy queries.",
@@ -205,7 +255,7 @@ const data = {
             role: "Systems Engineer- Data Scientist",
             period: "2023 - 2025",
             icon: "fas fa-sim-card",
-            gradient: "linear-gradient(135deg, #f59e0b 0%, #ef4444 100%)",
+            gradient: "linear-gradient(135deg, #d946ef 0%, #6d28d9 100%)",
             summary: "A hybrid recommender combining LightGBM churn prediction and LambdaMART plan ranking, with a GPT-4 layer that generates personalized, human-readable plan explanations.",
             tags: ["lightgbm", "lambdamart", "kmeans", "azure open ai", "pyspark", "ml"],
             impact: [
@@ -219,7 +269,7 @@ const data = {
                     "Engineered customer behavior features (roaming ratios, plan utilization, payment delays) in Azure Databricks; segmented users with MiniBatch K-Means.",
                     "Trained a LightGBM classifier for 30–60 day churn and a binary roaming-risk model combined with business rules.",
                     "Built a two-stage recommender: rule-based pre-filtering (device, budget, validity) then LambdaMART learning-to-rank.",
-                    "Added a GPT-4 personalization layer to convert cold scores into friendly, contextual plan suggestions."
+                    "Added a GPT-4 few-shot personalization layer that turns cold scores into friendly, contextual plan explanations."
                 ],
                 stack: ["LightGBM", "LambdaMART", "MiniBatch K-Means", "Azure OpenAI (GPT-4)", "Azure Databricks (PySpark)", "Azure Synapse"],
                 results: [
@@ -236,7 +286,7 @@ const data = {
             role: "Data Scientist",
             period: "2021 - 2023",
             icon: "fas fa-chart-line",
-            gradient: "linear-gradient(135deg, #10b981 0%, #0eb6e0 100%)",
+            gradient: "linear-gradient(135deg, #8b5cf6 0%, #1e1b4b 100%)",
             summary: "A 90-day demand forecasting solution using Facebook Prophet and K-Means customer segmentation, surfaced to leadership through Power BI.",
             tags: ["prophet", "kmeans", "power bi", "azure ml", "scikit-learn", "analysis"],
             impact: [
@@ -267,9 +317,9 @@ const data = {
             role: "Systems Engineer- Data Scientist",
             period: "2021 - 2023",
             icon: "fas fa-bullseye",
-            gradient: "linear-gradient(135deg, #ec4899 0%, #8b5cf6 100%)",
+            gradient: "linear-gradient(135deg, #581c87 0%, #09090b 100%)",
             summary: "A centralized recommendation engine unifying customer targeting across D2C web/app and partner retail channels, served as a real-time Azure ML REST API.",
-            tags: ["collaborative-filtering", "scikit-learn", "azure ml", "azure sql db", "ml"],
+            tags: ["collaborative-filtering", "scikit-learn", "azure ml", "redis", "azure sql db", "ml"],
             impact: [
                 "Unified offers across D2C + partner channels",
                 "Real-time recommendations in milliseconds",
@@ -281,9 +331,9 @@ const data = {
                     "Unified internal CRM and partner POS data via SQL (Azure Synapse) ETL into a standardized staging table.",
                     "Built a user-based collaborative filtering model (cosine similarity, k=10 neighbors) returning the top 3–5 next best actions.",
                     "Handled cold-start with a hybrid fallback to globally/regionally popular items.",
-                    "Deployed as a cached, real-time REST API in Azure ML consumed by D2C apps and partner POS systems."
+                    "Deployed as a real-time REST API on Azure ML with Redis caching, consumed by D2C web/app and partner POS systems."
                 ],
-                stack: ["User-Based Collaborative Filtering", "Scikit-learn", "Pandas/NumPy", "SQL (Azure Synapse)", "Azure ML Studio"],
+                stack: ["User-Based Collaborative Filtering", "Scikit-learn", "Pandas/NumPy", "SQL (Azure Synapse)", "Azure ML Studio", "Redis"],
                 results: [
                     "Consistent, real-time upsell recommendations across all touchpoints.",
                     "Evaluated offline with Precision@K / Recall@K and online with A/B tests on CTR and upsell conversion.",
@@ -298,7 +348,7 @@ const data = {
             role: "Data Scientist",
             period: "2021 - 2023",
             icon: "fas fa-eye",
-            gradient: "linear-gradient(135deg, #6366f1 0%, #0eb6e0 100%)",
+            gradient: "linear-gradient(135deg, #a78bfa 0%, #5b21b6 100%)",
             summary: "An automated defect-detection system using Faster R-CNN (PyTorch) and OpenCV, deployed on AKS to replace manual inspection on a SIM-card packaging line.",
             tags: ["faster-rcnn", "pytorch", "opencv", "computervision", "docker", "azure ml"],
             impact: [
@@ -329,13 +379,13 @@ const data = {
             role: "Research Intern",
             period: "2020",
             icon: "fas fa-plane",
-            gradient: "linear-gradient(135deg, #0ea5e9 0%, #14b8a6 100%)",
+            gradient: "linear-gradient(135deg, #e879f9 0%, #7e22ce 100%)",
             link: "https://www.ijariit.com/manuscript/dnn-%e2%80%8cdesign%e2%80%8c-%e2%80%8cfor%e2%80%8c-%e2%80%8cobject%e2%80%8c-%e2%80%8cdetection-in-%e2%80%8cairport%e2%80%8c-%e2%80%8crunway%e2%80%8c-%e2%80%8coperations%e2%80%8c/",
             linkLabel: "Read the paper",
             summary: "A comparative study of YOLOv3, Faster R-CNN, and SSD for detecting aircraft, birds, and vehicles in airport runway operations — published in IJARIIT.",
             tags: ["tensorflow", "computervision", "deeplearning", "research"],
             impact: [
-                "Published in IJARIIT, Dec 2020",
+                "Published in IJARIIT Vol. 6, Issue 6 (Dec 2020)",
                 "YOLOv3 best at ~74% accuracy",
                 "Custom 600+ image, 6-class dataset"
             ],
@@ -356,6 +406,15 @@ const data = {
         }
     ],
     projects: [
+        {
+            id: "specfront-ai",
+            title: "SpecFrontAI — 1st Place, Code Dribble Hackathon",
+            description: "Won 1st place at the Aspire Tech@Quest 2026 Code Dribble hackathon. An open-source LangGraph multi-agent framework in Python that turns product specifications into generated frontend code and UI prototypes.",
+            tags: ["langgraph", "agents", "python", "hackathon"],
+            link: "https://github.com/prajvalprasanna/specfront-agent",
+            icon: "fas fa-wand-magic-sparkles",
+            gradient: "linear-gradient(135deg, #c084fc 0%, #581c87 100%)"
+        },
         {
             id: "kaggle-agents",
             title: "Kaggle AI Agents Course",
@@ -479,6 +538,10 @@ const data = {
     ],
     awards: [
         {
+            name: "1st Place — Code Dribble Hackathon",
+            desc: "Aspire Tech@Quest 2026, for SpecFrontAI: a LangGraph multi-agent framework that turns product specs into frontend code."
+        },
+        {
             name: "Star of the Month Award",
             desc: "For resolving a critical defect impacting 5k international customers within 12 hours."
         },
@@ -531,6 +594,11 @@ const data = {
         "power bi": "fas fa-chart-pie",
         "faster-rcnn": "fas fa-vector-square",
         "pytorch": "fas fa-fire-flame-curved",
-        "collaborative-filtering": "fas fa-users"
+        "collaborative-filtering": "fas fa-users",
+        "fastapi": "fas fa-bolt",
+        "redis": "fas fa-memory",
+        "opentelemetry": "fas fa-satellite-dish",
+        "llmops": "fas fa-gears",
+        "hackathon": "fas fa-trophy"
     }
 };
