@@ -1,35 +1,35 @@
 /* ===== Themes =====
-   "Lavender dusk": soft lavender accents; small labels in white (dark) / black (light).
-   Dark (default): plum-tinted black.
-   Light: soft lavender-grey paper.
+   Soft navy accents; small labels in white (dark) / black (light).
+   Dark (default): blue-tinted black.
+   Light: cool blue-grey paper.
    Filled controls (resume button, active tab, hovers) use a soft tonal
-   lavender fill with lavender text rather than a solid block of colour.
+   blue fill with blue text rather than a solid block of colour.
    The active theme is set as data-theme on <html> (see index.html + script.js). */
 :root {
     color-scheme: dark;
 
-    --bg-color: #121016;            /* plum-tinted black */
-    --card-bg: #1a1720;             /* raised surfaces */
-    --card-border: #2b2733;
-    --text-color: #e6e1ec;
-    --heading-color: #f4f0f8;
-    --secondary-text: #9e97a8;
+    --bg-color: #0f1116;            /* blue-tinted black */
+    --card-bg: #171a21;             /* raised surfaces */
+    --card-border: #282c36;
+    --text-color: #e3e7ee;
+    --heading-color: #f3f6fa;
+    --secondary-text: #959cab;
 
-    --accent-color: #bfb0d9;        /* lavender for text, icons, borders */
-    --accent-strong: #34303d;       /* tonal lavender fill for buttons */
-    --on-accent: #d6cbe8;           /* lavender text on that fill */
-    --accent-soft: rgba(191, 176, 217, 0.08);
-    --accent-border: rgba(191, 176, 217, 0.35);
-    --accent-glow: rgba(191, 176, 217, 0.22);
+    --accent-color: #9fb4d6;        /* light navy for text, icons, borders */
+    --accent-strong: #2e3544;       /* tonal navy fill for buttons */
+    --on-accent: #c9d6ea;           /* light blue text on that fill */
+    --accent-soft: rgba(159, 180, 214, 0.08);
+    --accent-border: rgba(159, 180, 214, 0.35);
+    --accent-glow: rgba(159, 180, 214, 0.22);
     --label-color: #ffffff;         /* small section labels */
 
-    --tag-bg: rgba(230, 225, 236, 0.03);
-    --controls-bg: rgba(18, 16, 22, 0.88);
-    --overlay-bg: rgba(6, 5, 8, 0.72);
+    --tag-bg: rgba(227, 231, 238, 0.03);
+    --controls-bg: rgba(15, 17, 22, 0.88);
+    --overlay-bg: rgba(5, 6, 9, 0.72);
     --card-shadow: 0 10px 30px -12px rgba(0, 0, 0, 0.5);
     --award-color: #ffffff;
-    --glow-1: rgba(191, 176, 217, 0.05);
-    --glow-2: rgba(191, 176, 217, 0.03);
+    --glow-1: rgba(159, 180, 214, 0.05);
+    --glow-2: rgba(159, 180, 214, 0.03);
 
     --font-main: 'Inter', sans-serif;
 }
@@ -37,28 +37,28 @@
 :root[data-theme="light"] {
     color-scheme: light;
 
-    --bg-color: #f5f2f6;            /* soft lavender-grey paper */
-    --card-bg: #fcfbfd;
-    --card-border: #e4dfe9;
-    --text-color: #2f2a36;
-    --heading-color: #1e1a24;
-    --secondary-text: #6c6676;
+    --bg-color: #f3f5f8;            /* cool blue-grey paper */
+    --card-bg: #fbfcfd;
+    --card-border: #dfe4eb;
+    --text-color: #29303b;
+    --heading-color: #171c24;
+    --secondary-text: #646d7a;
 
-    --accent-color: #6c5b8a;        /* deep lavender, readable on light */
-    --accent-strong: #e8e1f1;       /* tonal lavender fill for buttons */
-    --on-accent: #4e4066;
-    --accent-soft: rgba(108, 91, 138, 0.07);
-    --accent-border: rgba(108, 91, 138, 0.3);
-    --accent-glow: rgba(108, 91, 138, 0.2);
+    --accent-color: #3a5682;        /* navy, readable on light */
+    --accent-strong: #e1e8f2;       /* tonal blue fill for buttons */
+    --on-accent: #2f4870;
+    --accent-soft: rgba(58, 86, 130, 0.07);
+    --accent-border: rgba(58, 86, 130, 0.3);
+    --accent-glow: rgba(58, 86, 130, 0.2);
     --label-color: #000000;
 
-    --tag-bg: rgba(108, 91, 138, 0.035);
-    --controls-bg: rgba(252, 251, 253, 0.88);
-    --overlay-bg: rgba(30, 26, 36, 0.4);
-    --card-shadow: 0 10px 30px -14px rgba(50, 40, 70, 0.16);
+    --tag-bg: rgba(58, 86, 130, 0.035);
+    --controls-bg: rgba(251, 252, 253, 0.88);
+    --overlay-bg: rgba(20, 26, 36, 0.4);
+    --card-shadow: 0 10px 30px -14px rgba(30, 45, 70, 0.16);
     --award-color: #000000;
-    --glow-1: rgba(108, 91, 138, 0.06);
-    --glow-2: rgba(108, 91, 138, 0.04);
+    --glow-1: rgba(58, 86, 130, 0.06);
+    --glow-2: rgba(58, 86, 130, 0.04);
 }
 
 * {
