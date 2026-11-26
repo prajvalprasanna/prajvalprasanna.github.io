@@ -1,32 +1,35 @@
 /* ===== Themes =====
-   Calm, muted palette: light coffee (latte) neutrals with soft lavender accents.
-   Dark (default): black with pale lavender accents and creamy text.
-   Light: latte/cream with dusty lavender accents.
+   "Lavender dusk": soft lavender accents with warm sand labels.
+   Dark (default): plum-tinted black.
+   Light: soft lavender-grey paper.
+   Filled controls (resume button, active tab, hovers) use a soft tonal
+   lavender fill with lavender text rather than a solid block of colour.
    The active theme is set as data-theme on <html> (see index.html + script.js). */
 :root {
     color-scheme: dark;
 
-    --bg-color: #0b0b0b;            /* black page */
-    --card-bg: #151414;             /* raised surfaces */
-    --card-border: #292726;
-    --text-color: #e4dbd1;          /* milky coffee */
-    --heading-color: #f1eae2;
-    --secondary-text: #a39789;
+    --bg-color: #121016;            /* plum-tinted black */
+    --card-bg: #1a1720;             /* raised surfaces */
+    --card-border: #2b2733;
+    --text-color: #e6e1ec;
+    --heading-color: #f4f0f8;
+    --secondary-text: #9e97a8;
 
-    --accent-color: #c7b8d8;        /* pale lavender for text, icons, borders */
-    --accent-strong: #b9aacb;       /* soft lavender for filled buttons */
-    --on-accent: #241e1b;           /* dark coffee text on buttons */
-    --accent-soft: rgba(199, 184, 216, 0.08);
-    --accent-border: rgba(199, 184, 216, 0.24);
-    --accent-glow: rgba(185, 170, 203, 0.28);
+    --accent-color: #bfb0d9;        /* lavender for text, icons, borders */
+    --accent-strong: #34303d;       /* tonal lavender fill for buttons */
+    --on-accent: #d6cbe8;           /* lavender text on that fill */
+    --accent-soft: rgba(191, 176, 217, 0.08);
+    --accent-border: rgba(191, 176, 217, 0.35);
+    --accent-glow: rgba(191, 176, 217, 0.22);
+    --label-color: #d9c3a5;         /* warm sand for small section labels */
 
-    --tag-bg: rgba(228, 219, 209, 0.03);
-    --controls-bg: rgba(11, 11, 11, 0.88);
-    --overlay-bg: rgba(0, 0, 0, 0.72);
-    --card-shadow: 0 10px 30px -12px rgba(0, 0, 0, 0.45);
-    --award-color: #d2b48c;         /* latte tan */
-    --glow-1: rgba(199, 184, 216, 0.05);
-    --glow-2: rgba(196, 164, 132, 0.05);
+    --tag-bg: rgba(230, 225, 236, 0.03);
+    --controls-bg: rgba(18, 16, 22, 0.88);
+    --overlay-bg: rgba(6, 5, 8, 0.72);
+    --card-shadow: 0 10px 30px -12px rgba(0, 0, 0, 0.5);
+    --award-color: #d9c3a5;         /* sand */
+    --glow-1: rgba(191, 176, 217, 0.05);
+    --glow-2: rgba(217, 195, 165, 0.035);
 
     --font-main: 'Inter', sans-serif;
 }
@@ -34,27 +37,28 @@
 :root[data-theme="light"] {
     color-scheme: light;
 
-    --bg-color: #f3ece4;            /* latte */
-    --card-bg: #faf6f1;             /* cream */
-    --card-border: #e5d9cc;
-    --text-color: #3e342d;          /* coffee */
-    --heading-color: #2c241f;
-    --secondary-text: #76685b;
+    --bg-color: #f5f2f6;            /* soft lavender-grey paper */
+    --card-bg: #fcfbfd;
+    --card-border: #e4dfe9;
+    --text-color: #2f2a36;
+    --heading-color: #1e1a24;
+    --secondary-text: #6c6676;
 
-    --accent-color: #74658a;        /* dusty lavender, dark enough to read */
-    --accent-strong: #cdbfdc;       /* very light lavender buttons */
-    --on-accent: #2c241f;
-    --accent-soft: rgba(160, 140, 185, 0.12);
-    --accent-border: rgba(116, 101, 138, 0.25);
-    --accent-glow: rgba(160, 140, 185, 0.3);
+    --accent-color: #6c5b8a;        /* deep lavender, readable on light */
+    --accent-strong: #e8e1f1;       /* tonal lavender fill for buttons */
+    --on-accent: #4e4066;
+    --accent-soft: rgba(108, 91, 138, 0.07);
+    --accent-border: rgba(108, 91, 138, 0.3);
+    --accent-glow: rgba(108, 91, 138, 0.2);
+    --label-color: #8f7048;         /* deep sand */
 
-    --tag-bg: rgba(160, 140, 185, 0.06);
-    --controls-bg: rgba(250, 246, 241, 0.88);
-    --overlay-bg: rgba(44, 36, 31, 0.4);
-    --card-shadow: 0 10px 30px -14px rgba(80, 60, 40, 0.18);
-    --award-color: #9c7444;
-    --glow-1: rgba(205, 191, 220, 0.18);
-    --glow-2: rgba(210, 180, 140, 0.14);
+    --tag-bg: rgba(108, 91, 138, 0.035);
+    --controls-bg: rgba(252, 251, 253, 0.88);
+    --overlay-bg: rgba(30, 26, 36, 0.4);
+    --card-shadow: 0 10px 30px -14px rgba(50, 40, 70, 0.16);
+    --award-color: #9a7a4e;
+    --glow-1: rgba(108, 91, 138, 0.06);
+    --glow-2: rgba(217, 195, 165, 0.12);
 }
 
 * {
@@ -125,7 +129,7 @@ body {
 
 .theme-toggle:hover {
     background: var(--accent-strong);
-    border-color: var(--accent-strong);
+    border-color: var(--accent-border);
     color: var(--on-accent);
     transform: rotate(-15deg);
 }
@@ -210,7 +214,7 @@ body {
 
 .social-btn:hover {
     background: var(--accent-strong);
-    border-color: var(--accent-strong);
+    border-color: var(--accent-border);
     color: var(--on-accent);
     transform: translateY(-2px);
 }
@@ -236,7 +240,7 @@ body {
     font-weight: 600;
     font-size: 0.95rem;
     border-radius: 8px;
-    border: 1px solid var(--accent-strong);
+    border: 1px solid var(--accent-border);
     transition: all 0.2s ease;
 }
 
@@ -526,7 +530,7 @@ body {
     font-size: 0.85rem;
     text-transform: uppercase;
     letter-spacing: 1px;
-    color: var(--secondary-text);
+    color: var(--label-color);
     margin-bottom: 15px;
     font-weight: 700;
     border-bottom: 1px solid var(--card-border);
@@ -670,17 +674,35 @@ body {
     margin-bottom: 60px;
 }
 
+/* Groups sit side by side (2 columns on wide screens, 1 on narrow) */
+#skills-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+    gap: 26px 40px;
+}
+
 .skill-group {
-    margin-bottom: 22px;
+    min-width: 0;
+}
+
+/* Smaller, quieter pills than the work-card tags */
+.skill-group .tags {
+    gap: 7px;
+}
+
+.skill-group .tag {
+    padding: 4px 10px;
+    font-size: 0.8rem;
+    color: var(--text-color);
 }
 
 .skill-group-title {
     font-size: 0.8rem;
     text-transform: uppercase;
     letter-spacing: 1px;
-    color: var(--secondary-text);
+    color: var(--label-color);
     font-weight: 700;
-    margin-bottom: 12px;
+    margin-bottom: 10px;
 }
 
 /* ===== Certifications & Awards ===== */
@@ -698,7 +720,7 @@ body {
     font-size: 0.85rem;
     text-transform: uppercase;
     letter-spacing: 1px;
-    color: var(--secondary-text);
+    color: var(--label-color);
     font-weight: 700;
     margin: 30px 0 15px;
 }
