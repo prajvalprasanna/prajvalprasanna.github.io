@@ -1,31 +1,32 @@
 /* ===== Themes =====
-   Dark (default): near-black with purple accents.
-   Light: soft white with deep-purple accents.
+   Calm, muted palette: light coffee (latte) neutrals with soft lavender accents.
+   Dark (default): black with pale lavender accents and creamy text.
+   Light: latte/cream with dusty lavender accents.
    The active theme is set as data-theme on <html> (see index.html + script.js). */
 :root {
     color-scheme: dark;
 
-    --bg-color: #0c0b10;            /* near-black page */
-    --card-bg: #16141d;             /* raised surfaces */
-    --card-border: #2a2733;
-    --text-color: #e9e7ef;
-    --heading-color: #ffffff;
-    --secondary-text: #a19eac;
+    --bg-color: #0b0b0b;            /* black page */
+    --card-bg: #151414;             /* raised surfaces */
+    --card-border: #292726;
+    --text-color: #e4dbd1;          /* milky coffee */
+    --heading-color: #f1eae2;
+    --secondary-text: #a39789;
 
-    --accent-color: #c084fc;        /* purple for text, icons, borders */
-    --accent-strong: #7c3aed;       /* purple for filled buttons */
-    --on-accent: #ffffff;           /* text on filled buttons */
-    --accent-soft: rgba(192, 132, 252, 0.1);
-    --accent-border: rgba(192, 132, 252, 0.3);
-    --accent-glow: rgba(124, 58, 237, 0.55);
+    --accent-color: #c7b8d8;        /* pale lavender for text, icons, borders */
+    --accent-strong: #b9aacb;       /* soft lavender for filled buttons */
+    --on-accent: #241e1b;           /* dark coffee text on buttons */
+    --accent-soft: rgba(199, 184, 216, 0.08);
+    --accent-border: rgba(199, 184, 216, 0.24);
+    --accent-glow: rgba(185, 170, 203, 0.28);
 
-    --tag-bg: rgba(255, 255, 255, 0.03);
-    --controls-bg: rgba(12, 11, 16, 0.85);
-    --overlay-bg: rgba(5, 4, 8, 0.75);
-    --card-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
-    --award-color: #fbbf24;
-    --glow-1: rgba(168, 85, 247, 0.08);
-    --glow-2: rgba(124, 58, 237, 0.06);
+    --tag-bg: rgba(228, 219, 209, 0.03);
+    --controls-bg: rgba(11, 11, 11, 0.88);
+    --overlay-bg: rgba(0, 0, 0, 0.72);
+    --card-shadow: 0 10px 30px -12px rgba(0, 0, 0, 0.45);
+    --award-color: #d2b48c;         /* latte tan */
+    --glow-1: rgba(199, 184, 216, 0.05);
+    --glow-2: rgba(196, 164, 132, 0.05);
 
     --font-main: 'Inter', sans-serif;
 }
@@ -33,27 +34,27 @@
 :root[data-theme="light"] {
     color-scheme: light;
 
-    --bg-color: #f7f6fb;
-    --card-bg: #ffffff;
-    --card-border: #e4e1ec;
-    --text-color: #1c1a23;
-    --heading-color: #0b0a10;
-    --secondary-text: #5b5868;
+    --bg-color: #f3ece4;            /* latte */
+    --card-bg: #faf6f1;             /* cream */
+    --card-border: #e5d9cc;
+    --text-color: #3e342d;          /* coffee */
+    --heading-color: #2c241f;
+    --secondary-text: #76685b;
 
-    --accent-color: #7c3aed;
-    --accent-strong: #7c3aed;
-    --on-accent: #ffffff;
-    --accent-soft: rgba(124, 58, 237, 0.08);
-    --accent-border: rgba(124, 58, 237, 0.28);
-    --accent-glow: rgba(124, 58, 237, 0.35);
+    --accent-color: #74658a;        /* dusty lavender, dark enough to read */
+    --accent-strong: #cdbfdc;       /* very light lavender buttons */
+    --on-accent: #2c241f;
+    --accent-soft: rgba(160, 140, 185, 0.12);
+    --accent-border: rgba(116, 101, 138, 0.25);
+    --accent-glow: rgba(160, 140, 185, 0.3);
 
-    --tag-bg: rgba(124, 58, 237, 0.03);
-    --controls-bg: rgba(255, 255, 255, 0.85);
-    --overlay-bg: rgba(20, 16, 30, 0.45);
-    --card-shadow: 0 10px 30px -12px rgba(40, 20, 80, 0.18);
-    --award-color: #d97706;
-    --glow-1: rgba(124, 58, 237, 0.06);
-    --glow-2: rgba(192, 38, 211, 0.05);
+    --tag-bg: rgba(160, 140, 185, 0.06);
+    --controls-bg: rgba(250, 246, 241, 0.88);
+    --overlay-bg: rgba(44, 36, 31, 0.4);
+    --card-shadow: 0 10px 30px -14px rgba(80, 60, 40, 0.18);
+    --award-color: #9c7444;
+    --glow-1: rgba(205, 191, 220, 0.18);
+    --glow-2: rgba(210, 180, 140, 0.14);
 }
 
 * {

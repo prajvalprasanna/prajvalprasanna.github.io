@@ -97,7 +97,7 @@ const data = {
             role: "Senior Engineer – Generative AI",
             period: "2025 - Present",
             icon: "fas fa-graduation-cap",
-            gradient: "linear-gradient(135deg, #a855f7 0%, #2e1065 100%)",
+            gradient: "linear-gradient(135deg, #a99bbb 0%, #5c4d48 100%)",
             summary: "A 3-agent LangGraph pipeline that automates transfer-credit evaluation for a US university — cutting each transcript from several hours of manual advisor work to 30–45 minutes, human review included.",
             tags: ["langgraph", "agents", "azure open ai", "fastapi", "redis", "llm"],
             impact: [
@@ -130,7 +130,7 @@ const data = {
             role: "Senior Engineer – Generative AI",
             period: "2025 - Present",
             icon: "fas fa-gauge-high",
-            gradient: "linear-gradient(135deg, #7c3aed 0%, #0f0a1a 100%)",
+            gradient: "linear-gradient(135deg, #b39a85 0%, #4e3d33 100%)",
             summary: "An evaluation service that turns advisor corrections into free ground truth — scoring every run of the transfer-credit pipeline field by field and attaching per-stage accuracy to its trace in Arize AX.",
             tags: ["arize", "opentelemetry", "llmops", "llm"],
             impact: [
@@ -161,7 +161,7 @@ const data = {
             role: "Senior Engineer – Generative AI",
             period: "2025",
             icon: "fas fa-ruler-combined",
-            gradient: "linear-gradient(135deg, #c026d3 0%, #3b0764 100%)",
+            gradient: "linear-gradient(135deg, #9d8fb0 0%, #4a3f52 100%)",
             summary: "A LangGraph agent that drafts Scope-of-Work documents for home and industrial remodelling projects by querying a multi-tenant platform's SQL databases through MCP tools — cutting drafting from hours to seconds.",
             tags: ["langgraph", "mcp", "agents", "azure open ai", "llm"],
             impact: [
@@ -192,7 +192,7 @@ const data = {
             role: "Senior Engineer – Generative AI",
             period: "2025",
             icon: "fas fa-flask",
-            gradient: "linear-gradient(135deg, #6d28d9 0%, #18181b 100%)",
+            gradient: "linear-gradient(135deg, #a68b74 0%, #3f322a 100%)",
             summary: "Voice, multimodal, and RAG builds that translated client business problems into deployable Gen AI solutions — including low-latency voice AI for a European bank.",
             tags: ["blandai", "mcp", "rag", "llm", "azure open ai"],
             impact: [
@@ -222,7 +222,7 @@ const data = {
             role: "Systems Engineer- Data Scientist",
             period: "2023 - 2025",
             icon: "fas fa-robot",
-            gradient: "linear-gradient(135deg, #9333ea 0%, #4c1d95 100%)",
+            gradient: "linear-gradient(135deg, #b3a3c2 0%, #6b5a52 100%)",
             summary: "Two production RAG assistants — a customer-support bot and an HR-policy bot — served as FastAPI services on AKS with Azure OpenAI, self-hosted Chroma, and Azure AD role-based access.",
             tags: ["rag", "azure open ai", "chromadb", "langchain", "fastapi", "llm", "docker"],
             impact: [
@@ -255,7 +255,7 @@ const data = {
             role: "Systems Engineer- Data Scientist",
             period: "2023 - 2025",
             icon: "fas fa-sim-card",
-            gradient: "linear-gradient(135deg, #d946ef 0%, #6d28d9 100%)",
+            gradient: "linear-gradient(135deg, #bfa58c 0%, #5e4a3d 100%)",
             summary: "A hybrid recommender combining LightGBM churn prediction and LambdaMART plan ranking, with a GPT-4 layer that generates personalized, human-readable plan explanations.",
             tags: ["lightgbm", "lambdamart", "kmeans", "azure open ai", "pyspark", "ml"],
             impact: [
@@ -286,7 +286,7 @@ const data = {
             role: "Data Scientist",
             period: "2021 - 2023",
             icon: "fas fa-chart-line",
-            gradient: "linear-gradient(135deg, #8b5cf6 0%, #1e1b4b 100%)",
+            gradient: "linear-gradient(135deg, #8f81a3 0%, #3a3140 100%)",
             summary: "A 90-day demand forecasting solution using Facebook Prophet and K-Means customer segmentation, surfaced to leadership through Power BI.",
             tags: ["prophet", "kmeans", "power bi", "azure ml", "scikit-learn", "analysis"],
             impact: [
@@ -317,7 +317,7 @@ const data = {
             role: "Systems Engineer- Data Scientist",
             period: "2021 - 2023",
             icon: "fas fa-bullseye",
-            gradient: "linear-gradient(135deg, #581c87 0%, #09090b 100%)",
+            gradient: "linear-gradient(135deg, #957a66 0%, #2f2620 100%)",
             summary: "A centralized recommendation engine unifying customer targeting across D2C web/app and partner retail channels, served as a real-time Azure ML REST API.",
             tags: ["collaborative-filtering", "scikit-learn", "azure ml", "redis", "azure sql db", "ml"],
             impact: [
@@ -348,7 +348,7 @@ const data = {
             role: "Data Scientist",
             period: "2021 - 2023",
             icon: "fas fa-eye",
-            gradient: "linear-gradient(135deg, #a78bfa 0%, #5b21b6 100%)",
+            gradient: "linear-gradient(135deg, #b8a8c6 0%, #7a6559 100%)",
             summary: "An automated defect-detection system using Faster R-CNN (PyTorch) and OpenCV, deployed on AKS to replace manual inspection on a SIM-card packaging line.",
             tags: ["faster-rcnn", "pytorch", "opencv", "computervision", "docker", "azure ml"],
             impact: [
@@ -379,7 +379,7 @@ const data = {
             role: "Research Intern",
             period: "2020",
             icon: "fas fa-plane",
-            gradient: "linear-gradient(135deg, #e879f9 0%, #7e22ce 100%)",
+            gradient: "linear-gradient(135deg, #ab927d 0%, #574657 100%)",
             link: "https://www.ijariit.com/manuscript/dnn-%e2%80%8cdesign%e2%80%8c-%e2%80%8cfor%e2%80%8c-%e2%80%8cobject%e2%80%8c-%e2%80%8cdetection-in-%e2%80%8cairport%e2%80%8c-%e2%80%8crunway%e2%80%8c-%e2%80%8coperations%e2%80%8c/",
             linkLabel: "Read the paper",
             summary: "A comparative study of YOLOv3, Faster R-CNN, and SSD for detecting aircraft, birds, and vehicles in airport runway operations — published in IJARIIT.",
@@ -413,7 +413,7 @@ const data = {
             tags: ["langgraph", "agents", "python", "hackathon"],
             link: "https://github.com/prajvalprasanna/specfront-agent",
             icon: "fas fa-wand-magic-sparkles",
-            gradient: "linear-gradient(135deg, #c084fc 0%, #581c87 100%)"
+            gradient: "linear-gradient(135deg, #a294b5 0%, #5a4639 100%)"
         },
         {
             id: "kaggle-agents",
